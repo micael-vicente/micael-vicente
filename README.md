@@ -27,7 +27,6 @@ Currently building an e-commerce platform, applying what I've learned so far:
 
 ## 💬 Let's Connect!  
 🔗 [LinkedIn](https://www.linkedin.com/in/micael-vicente-9230328a)  
-📧 [micaelvicente@gmail.com](mailto:micaelvicente@gmail.com)  
 
 <a href="https://github.com/anuraghazra/convoychat">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=micael-vicente&theme=dracula&layout=compact" />
