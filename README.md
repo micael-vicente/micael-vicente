@@ -1,44 +1,29 @@
-# 👋 Hi, I'm Micael Vicente  
-I'm a Senior Backend Developer with expertise in **Java** and **Spring** for scalable, robust backend systems.
+# 👋 Hi, I'm Micael Vicente
 
-## 🔭 I’m currently working on
-### go-e-commerce
-`Go` - `Elasticsearch` - `PostgreSQL`
-<br>As part of my Go learning journey.
+Senior Backend Developer based in Portugal. I build backend systems with **Java** and **Spring**, with a focus on microservices, event-driven architecture, AWS and API-first design.
 
-### ride-nexus
-`Java` - `Spring boot` - `GraphQL` - `PostgreSQL`
-<br>A platform to manage fleets, bookings and so on.
+## ⭐ Featured: [kafka-replay](https://github.com/micael-vicente/kafka-replay)
 
-Repos:
-- [Vehicle Service](https://github.com/micael-vicente/ride-nexus-vehicle)
+**Test an event-driven service without running the services it talks to.**
 
-### kafka-replay
-`Java` - `Spring boot` - `Kafka`
-<br><br>A library/project to help with local testing of event-driven applications.
+It works like an HTTP mock server, but for Kafka: you describe which messages to expect and what to answer, and it publishes the replies. When a mock doesn't fire, it tells you why.
 
-Repo: [kafka-replay](https://github.com/micael-vicente/kafka-replay)
+`Java` · `Spring Boot` · `Kafka`
 
-## 🌱 I’m currently learning
-### Go: https://go.dev/
-Currently building an e-commerce platform, applying what I've learned so far:
-- [Cart Service](https://github.com/micael-vicente/go-e-cart)
+## 🌱 Learning Go
+
+I'm building an e-commerce platform to learn Go:
+
+- [Cart service](https://github.com/micael-vicente/go-e-cart)
 - [Catalog service](https://github.com/micael-vicente/go-e-catalog)
 
-## 💬 Let's Connect!  
-🔗 [LinkedIn](https://www.linkedin.com/in/micael-vicente-9230328a)  
+`Go` · `PostgreSQL` · `Elasticsearch`
 
-<!--
-**micael-vicente/micael-vicente** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧰 Other projects
 
-Here are some ideas to get you started:
+- [mv-awesome-monitor](https://github.com/micael-vicente/mv-awesome-monitor): schedule HTTP availability checks and read their results through a REST API (Spring Boot, Quartz)
+- [ride-nexus-vehicle](https://github.com/micael-vicente/ride-nexus-vehicle): vehicle management service for RideNexus, a fleet and booking platform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💬 Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/micael-vicente-9230328a)
