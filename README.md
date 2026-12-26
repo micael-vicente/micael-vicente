@@ -10,14 +10,7 @@ It works like an HTTP mock server, but for Kafka: you describe which messages to
 
 `Java` · `Spring Boot` · `Kafka`
 
-## 🌱 Learning Go
-
-I'm building an e-commerce platform to learn Go:
-
-- [Cart service](https://github.com/micael-vicente/go-e-cart)
-- [Catalog service](https://github.com/micael-vicente/go-e-catalog)
-
-`Go` · `PostgreSQL` · `Elasticsearch`
+🌱 Also learning Go on the side.
 
 ## 🧰 Other projects
 
